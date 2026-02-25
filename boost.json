@@ -6,9 +6,13 @@
     "herd_mcp": true,
     "mcp": true,
     "nightwatch_mcp": false,
+    "packages": [
+        "laravel/fortify"
+    ],
     "sail": false,
     "skills": [
         "wayfinder-development",
-        "pest-testing"
+        "pest-testing",
+        "developing-with-fortify"
     ]
 }

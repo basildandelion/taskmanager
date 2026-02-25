@@ -15,3 +15,5 @@ Route::get('dashboard', function () {
 })->middleware(['auth', 'verified'])->name('dashboard');
 
 require __DIR__.'/settings.php';
+
+Route::resource('workspaces', 'App\Http\Controllers\WorkspaceController')->middleware(['auth', 'verified'])->names('workspaces');
